@@ -119,6 +119,13 @@ h1,h2,h3,p{margin:0}
 .full{flex:1 1 100%;height:clamp(300px,34vw,480px)}
 .card:not(:disabled):hover{transform:scale(1.01);transition:transform .25s ease}
 .card:disabled,.frame:disabled,.vcard:disabled{cursor:default}
+@media (max-width:600px){
+  .card--banner .label{left:16px;right:60px;bottom:12px}
+  .card--banner .label span{font-size:11px}
+  .card--banner .label strong{font-size:18px}
+  .card--banner .play--sm{width:32px;height:32px;right:12px;bottom:12px}
+  .card--banner .play--sm::after{border-width:5px 0 5px 8px;margin-left:2px}
+}
 
 .vsub{display:flex;flex-direction:column;gap:32px}
 .vsub h3{font-weight:700;font-size:clamp(32px,4.4vw,56px);line-height:1.05;letter-spacing:-.035em;text-align:center}
@@ -227,7 +234,7 @@ dialog.lightbox::backdrop{background:rgba(0,0,0,.88)}
     <div class="rows">
       <!-- DARK CHANNEL: opens the YouTube channel in a new tab -->
       <div class="row">
-        <a class="card full" href="https://www.youtube.com/@TheValuationDocs" target="_blank" rel="noopener" style="--bg-g:linear-gradient(145deg,#1D1D1F 0%,#34343F 55%,#5A5A68 100%);--poster:url('capa.jpeg') center / cover no-repeat">
+        <a class="card full card--banner" href="https://www.youtube.com/@TheValuationDocs" target="_blank" rel="noopener" style="height:auto;aspect-ratio:2752/1536;--bg-g:linear-gradient(145deg,#1D1D1F 0%,#34343F 55%,#5A5A68 100%);--poster:url('capa.jpeg') center / cover no-repeat">
           <span class="label"><span>100% AI</span><strong>Dark Channel</strong></span>
           <span class="play play--sm"></span>
         </a>
