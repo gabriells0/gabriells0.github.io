@@ -74,6 +74,20 @@ h1,h2,h3,p{margin:0}
 .cta{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px 32px;margin-top:32px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 28px;background:var(--ink);color:#fff;border-radius:999px;font-weight:500}
 .link{font-size:19px;color:#0066CC}
+/* HERO REEL */
+.hero-grid{display:flex;flex-direction:column;align-items:center}
+.hero .hero-reel{flex:none;width:min(300px,74vw);aspect-ratio:9/16;margin-top:clamp(40px,8vw,56px);box-shadow:0 24px 48px rgba(0,0,0,.16)}
+.hero .hero-reel .label strong{font-size:clamp(18px,2vw,22px)}
+.hero .hero-reel:hover{transform:scale(1.01);transition:transform .25s ease}
+@media (min-width:900px){
+  .hero{padding-top:clamp(48px,6vw,88px)}
+  .hero-grid{flex-direction:row;justify-content:space-between;gap:clamp(48px,6vw,96px);text-align:left}
+  .hero-text{flex:1 1 auto;min-width:0}
+  .hero h1{margin-left:0;font-size:clamp(64px,7.6vw,112px)}
+  .hero .sub{margin-left:0}
+  .hero .cta{justify-content:flex-start}
+  .hero .hero-reel{width:clamp(280px,26vw,340px);margin-top:0}
+}
 
 /* VIDEO FRAMES AND PLAY BUTTONS */
 .frame{position:relative;display:block;width:100%;overflow:hidden;border-radius:clamp(16px,2.4vw,32px);
@@ -206,16 +220,23 @@ dialog.lightbox::backdrop{background:rgba(0,0,0,.88)}
 </nav>
 
 <header class="hero" id="top">
-  <div class="wrap">
-    <div class="eyebrow"><span class="eb">CREATIVE DIRECTOR</span><span class="eb-sep"> — </span><span class="eb">AI &amp; VISUAL STORYTELLING</span></div>
-    <h1>Cut for meaning.</h1>
-    <p class="sub">From AI concept to final cut.</p>
-    <div class="cta">
-      <a class="btn" href="#contact">Get in touch</a>
-      <a class="link" href="#work">See the work ›</a>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <div class="eyebrow"><span class="eb">CREATIVE DIRECTOR</span><span class="eb-sep"> — </span><span class="eb">AI &amp; VISUAL STORYTELLING</span></div>
+      <h1>Cut for meaning.</h1>
+      <p class="sub">From AI concept to final cut.</p>
+      <div class="cta">
+        <a class="btn" href="#contact">Get in touch</a>
+        <a class="link" href="#work">See the work ›</a>
+      </div>
     </div>
 
-    <!-- SHOWREEL: paste your link in data-video -->
+    <!-- HERO REEL: video link in data-video, cover image in data-poster -->
+    <button class="vcard hero-reel" data-video="https://youtube.com/shorts/RsnU6uv2lzQ" data-poster="capahero.jpeg" data-title="One director. A full AI crew." data-vertical style="--bg-g:linear-gradient(160deg,#1D1D1F 0%,#34343F 55%,#5A5A68 100%)">
+      <span class="play play--md"></span>
+      <span class="label"><span>How I work</span><strong>One director. A full AI crew.</strong></span>
+    </button>
+  </div>
 </header>
 
 <section class="facts">
