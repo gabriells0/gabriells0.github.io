@@ -13,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
 <!--
   HOW TO FILL THIS SITE
@@ -74,6 +75,13 @@ h1,h2,h3,p{margin:0}
 .cta{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px 32px;margin-top:32px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 28px;background:var(--ink);color:#fff;border-radius:999px;font-weight:500}
 .link{font-size:19px;color:#0066CC}
+
+/* INSTAGRAM PILL */
+.ig{display:inline-flex;align-items:center;gap:10px;margin-top:28px;padding:6px 16px 6px 6px;border-radius:999px;background:var(--soft);border:1px solid rgba(0,0,0,.06);font-size:15px;line-height:1}
+.ig-icon{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:9px;color:#fff;font-size:19px;background:radial-gradient(circle at 30% 107%,#FDF497 0%,#FDF497 5%,#FD5949 45%,#D6249F 60%,#285AEB 90%)}
+.ig-handle{font-weight:600}
+.ig-note{color:var(--muted)}
+@media (max-width:420px){.ig-note{display:none}}
 
 /* VIDEO FRAMES AND PLAY BUTTONS */
 .frame{position:relative;display:block;width:100%;overflow:hidden;border-radius:clamp(16px,2.4vw,32px);
@@ -227,6 +235,11 @@ dialog.lightbox::backdrop{background:rgba(0,0,0,.88)}
       <a class="btn" href="#contact">Get in touch</a>
       <a class="link" href="#work">See the work ›</a>
     </div>
+    <a class="ig" href="https://www.instagram.com/gabriells0/" target="_blank" rel="noopener" aria-label="Gabriel on Instagram, @gabriells0">
+      <span class="ig-icon"><i class="fa-brands fa-instagram" aria-hidden="true"></i></span>
+      <span class="ig-handle">@gabriells0</span>
+      <span class="ig-note">More work on Instagram ›</span>
+    </a>
   </div>
 </header>
 
