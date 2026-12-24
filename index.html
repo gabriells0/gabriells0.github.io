@@ -139,6 +139,7 @@ h1,h2,h3,p{margin:0}
 
 .vsub{display:flex;flex-direction:column;gap:32px}
 .vsub h3{font-weight:700;font-size:clamp(32px,4.4vw,56px);line-height:1.05;letter-spacing:-.035em;text-align:center}
+.game-note{font-size:17px;line-height:1.5;color:var(--muted-dark);max-width:720px;margin:-4px 0 12px}
 .vrow{display:flex;flex-wrap:wrap;gap:20px}
 .vcard{position:relative;display:block;flex:1 1 150px;min-width:0;aspect-ratio:9/16;border-radius:var(--radius);overflow:hidden;
   --poster:none;background:var(--poster),var(--bg-g)}
@@ -285,6 +286,14 @@ dialog.lightbox::backdrop{background:rgba(0,0,0,.88)}
     </div>
 
     <div class="rows">
+      <!-- GAME: opens the browser game in a new tab -->
+      <div class="row">
+        <a class="card full card--banner card--game" href="https://hybridvision.com.br/game/" target="_blank" rel="noopener" style="height:auto;aspect-ratio:1200/630;--bg-g:linear-gradient(145deg,#0B486B 0%,#F56217 100%);--poster:url('https://hybridvision.com.br/game/capa.jpg') center / cover no-repeat">
+          <span class="label"><span>Browser game · Play now</span><strong>Caiçara Game</strong></span>
+          <span class="play play--sm"></span>
+        </a>
+      </div>
+      <p class="game-note">An open-world game set in my hometown on the São Paulo coast: a delivery robot fights worms along the seafront. Ten missions, playable in the browser on phone or desktop. Concept, art direction and build.</p>
       <!-- DARK CHANNEL: opens the YouTube channel in a new tab -->
       <div class="row">
         <a class="card full card--banner" href="https://www.youtube.com/@TheValuationDocs" target="_blank" rel="noopener" style="height:auto;aspect-ratio:2752/1536;--bg-g:linear-gradient(145deg,#1D1D1F 0%,#34343F 55%,#5A5A68 100%);--poster:url('capa.jpeg') center / cover no-repeat">
@@ -308,10 +317,37 @@ dialog.lightbox::backdrop{background:rgba(0,0,0,.88)}
           <span class="play play--sm"></span>
         </button>
       </div>
-      <div class="row">
-        <button class="card full" data-video="https://www.youtube.com/watch?v=0z9a0IeE3kc" data-poster="ai-assisted.jpg" data-title="AI-assisted short" style="--bg-g:linear-gradient(145deg,#0F0C29 0%,#302B63 55%,#24243E 100%)">
-          <span class="label"><span>AI-assisted</span><strong>Water Surrealism</strong></span>
-          <span class="play play--sm"></span>
+    </div>
+
+    <div class="vsub">
+      <div>
+        <h3>Made in Brazil.</h3>
+        <p class="section-sub">AI ads for Brazilian businesses, made at Hybrid Vision Co., my studio. In Portuguese.</p>
+      </div>
+      <div class="vrow">
+        <button class="vcard" data-video="https://www.youtube.com/shorts/arrN2GvKixE" data-title="Client work - Boutique Santa Carne" data-vertical style="--bg-g:linear-gradient(160deg,#3B1F14 0%,#9A3B22 100%)">
+          <span class="play play--xs"></span>
+          <span class="label"><span>Client work</span><strong>Butcher shop</strong></span>
+        </button>
+        <button class="vcard" data-video="https://www.youtube.com/shorts/QAMn5khIGTE" data-title="Brand film - Home decor store" data-vertical style="--bg-g:linear-gradient(160deg,#2C3E50 0%,#BDC3C7 100%)">
+          <span class="play play--xs"></span>
+          <span class="label"><span>Brand film</span><strong>Home decor</strong></span>
+        </button>
+        <button class="vcard" data-video="https://www.youtube.com/shorts/FpqiZoq40ng" data-title="Spec ad - Coffee shop" data-vertical style="--bg-g:linear-gradient(160deg,#3E2723 0%,#A1887F 100%)">
+          <span class="play play--xs"></span>
+          <span class="label"><span>Spec ad</span><strong>Coffee shop</strong></span>
+        </button>
+        <button class="vcard" data-video="https://www.youtube.com/shorts/42P6oSdHfrg" data-title="Spec ad - Pet shop" data-vertical style="--bg-g:linear-gradient(160deg,#1D976C 0%,#93F9B9 100%)">
+          <span class="play play--xs"></span>
+          <span class="label"><span>Spec ad</span><strong>Pet shop</strong></span>
+        </button>
+        <button class="vcard" data-video="https://www.youtube.com/shorts/EmCVEJNalZA" data-title="Spec ad - Sneaker store" data-vertical style="--bg-g:linear-gradient(160deg,#232526 0%,#414345 100%)">
+          <span class="play play--xs"></span>
+          <span class="label"><span>Spec ad</span><strong>Sneakers</strong></span>
+        </button>
+        <button class="vcard" data-video="https://www.youtube.com/shorts/ZWV6AEqoDBU" data-title="AI music video - MC Nexo" data-vertical style="--bg-g:linear-gradient(160deg,#0F0C29 0%,#302B63 55%,#24243E 100%)">
+          <span class="play play--xs"></span>
+          <span class="label"><span>AI music video</span><strong>MC Nexo</strong></span>
         </button>
       </div>
     </div>
