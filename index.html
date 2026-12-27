@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" style="color-scheme:dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gabriel Schneider — Creative Director, AI &amp; Visual Storytelling</title>
 <meta name="description" content="Creative director and video editor from Brazil, working with AI and live footage. Narrative, brand and short-form work in English and Portuguese.">
-<meta name="theme-color" content="#FBFBFD">
+<meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Gabriel Schneider — Creative Director, AI &amp; Visual Storytelling">
 <meta property="og:description" content="Cut for meaning. AI and visual storytelling from Brazil, in English and Portuguese.">
@@ -26,7 +26,7 @@
 
 <style>
 :root{
-  --bg:#FBFBFD; --ink:#1D1D1F; --muted:#6E6E73; --soft:#F5F5F7;
+  --bg:#000; --ink:#F5F5F7; --muted:#A1A1A6; --soft:#161617;
   --black:#000; --muted-dark:#A1A1A6; --text-dark:#F5F5F7;
   --radius:28px; --max:1200px; --pad:clamp(16px,4vw,48px);
   --font:'Inter',-apple-system,'SF Pro Display','Segoe UI',system-ui,sans-serif;
@@ -43,7 +43,7 @@ h1,h2,h3,p{margin:0}
 .wrap{max-width:var(--max);margin:0 auto}
 
 /* NAV */
-.nav{padding:0 var(--pad);border-bottom:1px solid rgba(0,0,0,.08)}
+.nav{padding:0 var(--pad);border-bottom:1px solid rgba(255,255,255,.12)}
 .nav .wrap{min-height:56px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 28px}
 .brand{font-weight:600;letter-spacing:-.01em}
 .nav-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;font-size:14px}
@@ -73,11 +73,11 @@ h1,h2,h3,p{margin:0}
 .hero h1{margin:8px auto 0;max-width:980px;font-weight:700;font-size:clamp(48px,8.4vw,120px);line-height:1;letter-spacing:-.04em;text-wrap:balance}
 .hero .sub{margin:24px auto 0;max-width:620px;font-size:clamp(19px,2vw,26px);line-height:1.3;letter-spacing:-.01em;color:var(--muted)}
 .cta{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px 32px;margin-top:32px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 28px;background:var(--ink);color:#fff;border-radius:999px;font-weight:500}
-.link{font-size:19px;color:#0066CC}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 28px;background:var(--ink);color:#000;border-radius:999px;font-weight:500}
+.link{font-size:19px;color:#2997FF}
 
 /* INSTAGRAM PILL */
-.ig{display:inline-flex;align-items:center;gap:10px;margin-top:28px;padding:6px 16px 6px 6px;border-radius:999px;background:var(--soft);border:1px solid rgba(0,0,0,.06);font-size:15px;line-height:1}
+.ig{display:inline-flex;align-items:center;gap:10px;margin-top:28px;padding:6px 16px 6px 6px;border-radius:999px;background:var(--soft);border:1px solid rgba(255,255,255,.1);font-size:15px;line-height:1}
 .ig-icon{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:9px;color:#fff;font-size:19px;background:radial-gradient(circle at 30% 107%,#FDF497 0%,#FDF497 5%,#FD5949 45%,#D6249F 60%,#285AEB 90%)}
 .ig-handle{font-weight:600}
 .ig-note{color:var(--muted)}
@@ -89,7 +89,7 @@ h1,h2,h3,p{margin:0}
 .frame--reel{margin-top:clamp(40px,6vw,80px);aspect-ratio:16/9}
 .frame--intro{aspect-ratio:16/10;border-radius:var(--radius);--bg-g:linear-gradient(145deg,#2C2C34 0%,#4A4A58 100%)}
 .play{position:absolute;display:flex;align-items:center;justify-content:center;border-radius:50%;background:rgba(255,255,255,.94)}
-.play::after{content:"";width:0;height:0;border-style:solid;border-color:transparent transparent transparent var(--ink)}
+.play::after{content:"";width:0;height:0;border-style:solid;border-color:transparent transparent transparent #1D1D1F}
 .play--lg{left:50%;top:50%;width:clamp(64px,8vw,104px);height:clamp(64px,8vw,104px);transform:translate(-50%,-50%)}
 .play--lg::after{border-width:clamp(10px,1.3vw,16px) 0 clamp(10px,1.3vw,16px) clamp(16px,2vw,26px);margin-left:6px}
 .play--md{left:50%;top:50%;width:72px;height:72px;transform:translate(-50%,-50%)}
@@ -153,7 +153,7 @@ h1,h2,h3,p{margin:0}
 .intro .wrap{display:flex;flex-direction:column;gap:clamp(32px,4vw,56px)}
 .intro .section-sub{color:var(--muted)}
 .trio{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;width:100%;max-width:1180px;margin:0 auto}
-.trio .vcard{box-shadow:0 20px 40px rgba(0,0,0,.14)}
+.trio .vcard{box-shadow:0 20px 40px rgba(0,0,0,.5)}
 .trio .vcard .label strong{font-size:clamp(18px,1.8vw,22px)}
 .trio .vcard:not(:disabled):hover{transform:scale(1.01);transition:transform .25s ease}
 @media (max-width:760px){
@@ -178,7 +178,7 @@ h1,h2,h3,p{margin:0}
 .about-text .lead{font-size:clamp(19px,1.8vw,24px);line-height:1.35;letter-spacing:-.01em}
 .about-text .small{color:var(--muted)}
 .about-media{flex:1 1 420px;min-width:0}
-.book{background:#fff;border-radius:var(--radius);padding:clamp(20px,3vw,32px);display:flex;flex-wrap:wrap;align-items:center;gap:20px 28px}
+.book{background:#1C1C1E;border-radius:var(--radius);padding:clamp(20px,3vw,32px);display:flex;flex-wrap:wrap;align-items:center;gap:20px 28px}
 .cover{flex:0 0 auto;display:block;width:88px;height:132px;object-fit:cover;border-radius:4px;background:linear-gradient(180deg,#203A43,#2C5364 70%,#71B280);box-shadow:0 8px 20px rgba(0,0,0,.18)}
 .book-text{flex:1 1 300px;min-width:0}
 .book-text small{display:block;font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
@@ -189,7 +189,7 @@ h1,h2,h3,p{margin:0}
 .edition{display:flex;align-items:center;gap:16px}
 .ed-text{display:flex;flex-direction:column;gap:2px}
 .ed-text strong{font-size:18px;font-weight:600;letter-spacing:-.01em}
-.ed-text small{color:#0066CC;font-size:15px}
+.ed-text small{color:#2997FF;font-size:15px}
 .flag{font-size:20px;line-height:1}
 .cover--pt{background:linear-gradient(180deg,#134E5E,#1F7A5A 70%,#E6C84A)}
 
