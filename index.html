@@ -152,7 +152,7 @@ h1,h2,h3,p{margin:0}
 .intro{padding:clamp(72px,9vw,128px) var(--pad) 0}
 .intro .wrap{display:flex;flex-direction:column;gap:clamp(32px,4vw,56px)}
 .intro .section-sub{color:var(--muted)}
-.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;width:100%;max-width:1040px;margin:0 auto}
+.trio{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;width:100%;max-width:1180px;margin:0 auto}
 .trio .vcard{box-shadow:0 20px 40px rgba(0,0,0,.14)}
 .trio .vcard .label strong{font-size:clamp(18px,1.8vw,22px)}
 .trio .vcard:not(:disabled):hover{transform:scale(1.01);transition:transform .25s ease}
@@ -251,6 +251,11 @@ dialog.lightbox::backdrop{background:rgba(0,0,0,.88)}
       <p class="section-sub">Who I am and how I work.</p>
     </div>
     <div class="trio">
+      <!-- INTRO 0: personal intro -->
+      <button class="vcard" data-video="https://youtube.com/shorts/BWZBBOgBvFQ" data-title="Hi, I'm Gabriel." data-vertical style="--bg-g:linear-gradient(160deg,#2B2B2B 0%,#4A4038 55%,#7A6A58 100%)">
+        <span class="play play--md"></span>
+        <span class="label"><span>Intro</span><strong>Hi, I’m Gabriel.</strong></span>
+      </button>
       <!-- INTRO 1: animated robots video -->
       <button class="vcard" data-video="https://youtube.com/shorts/RsnU6uv2lzQ" data-poster="IMG_3765.jpeg" data-title="One director. A full AI crew." data-vertical style="--bg-g:linear-gradient(160deg,#1D1D1F 0%,#34343F 55%,#5A5A68 100%)">
         <span class="play play--md"></span>
