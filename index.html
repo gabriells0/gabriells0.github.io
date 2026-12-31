@@ -140,6 +140,15 @@ h1,h2,h3,p{margin:0}
 .vsub{display:flex;flex-direction:column;gap:32px}
 .vsub h3{font-weight:700;font-size:clamp(32px,4.4vw,56px);line-height:1.05;letter-spacing:-.035em;text-align:center}
 .game-note{font-size:17px;line-height:1.5;color:var(--muted-dark);max-width:720px;margin:-4px 0 12px}
+.feature13{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;max-width:900px;margin:0 auto;width:100%}
+.feature13 .vcard{flex:none;width:100%}
+.feature13-text h3{font-weight:700;font-size:clamp(28px,3.4vw,44px);line-height:1.08;letter-spacing:-.03em}
+.feature13-text p{margin-top:16px;font-size:clamp(17px,1.5vw,20px);line-height:1.5;color:var(--muted)}
+.series-row{justify-content:center}
+.series-row .vcard{flex:0 1 300px}
+.series-note{max-width:720px;margin:0 auto;text-align:center;font-size:17px;line-height:1.5;color:var(--muted-dark)}
+.series-note strong{color:inherit;font-weight:600}
+@media (max-width:833px){.feature13{grid-template-columns:1fr;max-width:340px}.feature13-text{text-align:center}.series-row .vcard{flex:1 1 40%}}
 .vrow{display:flex;flex-wrap:wrap;gap:20px}
 .vcard{position:relative;display:block;flex:1 1 150px;min-width:0;aspect-ratio:9/16;border-radius:var(--radius);overflow:hidden;
   --poster:none;background:var(--poster),var(--bg-g)}
@@ -272,6 +281,15 @@ dialog.lightbox::backdrop{background:rgba(0,0,0,.88)}
         <span class="label"><span>Creative direction</span><strong>A watch ad, no studio.</strong></span>
       </button>
     </div>
+    <div class="feature13">
+      <button class="vcard" data-video="https://www.youtube.com/shorts/OwtkRRmN5sg" data-poster="poster-13-years.jpg" data-title="Thirteen Years of Footage" data-vertical style="--bg-g:linear-gradient(160deg,#0B1F3A 0%,#1E3A5F 100%)">
+        <span class="play play--md"></span>
+      </button>
+      <div class="feature13-text">
+        <h3>The camera changed. The eye didn’t.</h3>
+        <p>Thirteen years in one minute: street protests in the Baixada Santista, surf in California and Hawaii, the skate spots of Santos, and now AI films and series made back home in São Vicente. Same storyteller, new tools.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -326,14 +344,28 @@ dialog.lightbox::backdrop{background:rgba(0,0,0,.88)}
 
     <div class="vsub">
       <div>
+        <h3>Original series.</h3>
+        <p class="section-sub">Vertical web series I write and direct with AI, set where I grew up. In Portuguese.</p>
+      </div>
+      <div class="vrow series-row">
+        <button class="vcard" data-video="https://www.youtube.com/shorts/GWXXlcc2ny8" data-poster="poster-lacre.jpg" data-title="O Lacre - trailer" data-vertical style="--bg-g:linear-gradient(160deg,#0D1B2A 0%,#1B263B 55%,#415A77 100%)">
+          <span class="play play--sm"></span>
+          <span class="label"><span>Crime series · Trailer</span><strong>O Lacre</strong></span>
+        </button>
+        <button class="vcard" data-video="https://www.youtube.com/shorts/bdttLkf6iWw" data-poster="poster-saovicente.jpg" data-title="São Vicente 1532 - trailer" data-vertical style="--bg-g:linear-gradient(160deg,#3E2723 0%,#795548 55%,#BCAAA4 100%)">
+          <span class="play play--sm"></span>
+          <span class="label"><span>Mockumentary · Trailer</span><strong>São Vicente 1532</strong></span>
+        </button>
+      </div>
+      <p class="series-note"><strong>O Lacre:</strong> a crime thriller around a sealed container at the Port of Santos. <strong>São Vicente 1532:</strong> the founding of Brazil’s first town, told as a documentary with historical characters who talk like people today.</p>
+    </div>
+
+    <div class="vsub">
+      <div>
         <h3>Made in Brazil.</h3>
         <p class="section-sub">AI ads for Brazilian businesses, made at Hybrid Vision Co., my studio. In Portuguese.</p>
       </div>
       <div class="vrow">
-        <button class="vcard" data-video="https://www.youtube.com/shorts/GWXXlcc2ny8" data-title="Brazilian series - O Lacre" data-vertical style="--bg-g:linear-gradient(160deg,#0D1B2A 0%,#1B263B 55%,#415A77 100%)">
-          <span class="play play--xs"></span>
-          <span class="label"><span>Brazilian series</span><strong>O Lacre</strong></span>
-        </button>
         <button class="vcard" data-video="https://www.youtube.com/shorts/EO5oOmu4bik" data-title="Studio film - Hybrid Vision" data-vertical style="--bg-g:linear-gradient(160deg,#0B1F3A 0%,#2997FF 100%)">
           <span class="play play--xs"></span>
           <span class="label"><span>Studio film</span><strong>Hybrid Vision</strong></span>
